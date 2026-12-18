@@ -1,5 +1,5 @@
 var builder = DistributedApplication.CreateBuilder(args);
 
-builder.AddProject<Projects.Sportyfy>("sportyfy");
+builder.AddDotnetProject("sportyfy", "../Sportyfy/Sportyfy.csproj");
 
 builder.Build().Run();
